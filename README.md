@@ -1,2 +1,2 @@
 # SimpleGames_yzcraft
-simple games deved by yzcraft
+## 这能说啥, 玩爽了呗
