@@ -1,2 +1,3 @@
 # SimpleGames_yzcraft
-## 这能说啥, 玩爽了呗
+## there are simple games deved by yzcraft
+## just play and enjoy
